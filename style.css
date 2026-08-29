@@ -1,0 +1,68 @@
+h2 {
+  text-align: center;
+}
+body {
+  background-color: antiquewhite;
+  text-align: center;
+  font-family: cursive;
+  background: url("https://static0.gamerantimages.com/wordpress/wp-content/uploads/2022/09/Collage-Maker-04-Sep-2022-0213-PM.jpg?w=1600&h=1200&fit=crop");
+  margin: 20px;
+}
+div {
+  background-color: rgba(249, 247, 247, 0.523);
+  border-radius: 20px;
+  padding: 10px;
+  margin: 10px;
+}
+h1 {
+  font-weight: bold;
+}
+#about {
+  background-color: rgb(127, 255, 212);
+}
+#message {
+  background-color: lightyellow;
+  border: 2px black dashed;
+}
+#sports {
+  background-color: rgb(127, 255, 212);
+}
+#sports ul {
+  text-align: left;
+}
+
+.images img {
+  width: 350px;
+  height: 200px;
+  border-radius: 20px;
+  margin: 10px;
+}
+#profile-photo {
+  height: 350px;
+  border-radius: 20px;
+  margin: 10px;
+}
+#football,
+#book-cover,
+#fighting {
+  height: 350px;
+  border-radius: 20px;
+}
+nav {
+  width: 100%;
+  text-align: center;
+}
+nav ul {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+}
+nav a {
+  text-decoration: none;
+  color: black;
+  text-transform: uppercase;
+}
+nav a:hover {
+  color: red;
+  text-decoration: underline;
+}
